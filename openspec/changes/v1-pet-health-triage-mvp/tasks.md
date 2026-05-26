@@ -1,50 +1,50 @@
-﻿# Tasks: V1 Pet Health Triage MVP
+﻿# Tasks：V1 寵物健康決策輔助 MVP
 
-## 1. App Skeleton
+## 1. App 骨架
 
-- [x] Create Expo app
-- [x] Create basic screens
-- [x] Create shared domain types
-- [x] Add mock data
-- [x] Pass TypeScript check
+- [x] 建立 Expo App
+- [x] 建立基礎畫面
+- [x] 建立共用 domain types
+- [x] 加入 mock data
+- [x] 通過 TypeScript 檢查
 
 ## 2. Question Flow Engine
 
-- [ ] Create event-type question data structure
-- [ ] Support vomiting questions
-- [ ] Support abnormal posture questions
-- [ ] Support stool abnormality questions
-- [ ] Support urination abnormality questions
-- [ ] Each question has a stable question id
-- [ ] Each question has an answer type
-- [ ] UI can render questions dynamically
+- [ ] 建立事件類型對應問題資料結構
+- [ ] 支援嘔吐問題
+- [ ] 支援姿勢異常問題
+- [ ] 支援排便異常問題
+- [ ] 支援排尿異常問題
+- [ ] 問題需包含穩定 question id
+- [ ] 問題需支援 answer type
+- [ ] UI 可動態渲染問題
 
 ## 3. Risk Rule Engine
 
-- [ ] Create deterministic risk rules
-- [ ] Support green, yellow, orange, and red risk levels
-- [ ] Red-flag symptoms can upgrade risk level
-- [ ] Add unit tests
+- [ ] 建立確定性的風險分級規則
+- [ ] 支援 green、yellow、orange、red
+- [ ] 紅旗症狀可強制升級風險
+- [ ] 加入單元測試
 
 ## 4. Vet Summary Generator
 
-- [ ] Generate copyable vet-ready summary
-- [ ] Summary includes pet profile
-- [ ] Summary includes event type
-- [ ] Summary includes symptom answers
-- [ ] Summary includes risk level
-- [ ] Summary uses non-diagnostic language
+- [ ] 產生可複製就醫摘要
+- [ ] 摘要包含寵物資料
+- [ ] 摘要包含事件類型
+- [ ] 摘要包含症狀回答
+- [ ] 摘要包含風險分級
+- [ ] 摘要使用非診斷性語言
 
-## 5. Safety and Wording Check
+## 5. 安全與用語檢查
 
-- [ ] UI does not use diagnosis, prescription, or treatment-plan wording
-- [ ] Result screen includes safety disclaimer
-- [ ] Red risk clearly recommends urgent veterinary care
+- [ ] UI 不出現診斷、開藥、治療方案等用語
+- [ ] 結果頁包含安全聲明
+- [ ] red 風險明確建議就醫
 
-## 6. V1 Non-Scope Confirmation
+## 6. 非 V1 範圍確認
 
-- [ ] No AI API integration
-- [ ] No payment
-- [ ] No pharmacy map
-- [ ] No community
-- [ ] No vet video consultation
+- [ ] 不接 AI API
+- [ ] 不做付費
+- [ ] 不做藥品地圖
+- [ ] 不做社群
+- [ ] 不做獸醫視訊諮詢

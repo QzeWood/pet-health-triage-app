@@ -1,52 +1,47 @@
-﻿# Proposal: V1 Pet Health Triage MVP
+﻿# Proposal：V1 寵物健康決策輔助 MVP
 
-## Background
+## 背景
 
-Pet owners often notice that something is abnormal, but they may not know whether the situation is mild, requires observation, requires contacting a veterinarian, or requires urgent care.
+飼主在寵物出現異常狀況時，常見困境不是完全不知道有問題，而是知道寵物「怪怪的」，但無法判斷目前情況是否嚴重、是否需要立即就醫，或是否可以先觀察。
 
-Visiting a veterinary hospital has real costs, including medical cost, travel time, waiting time, pet stress, and owner anxiety.
+送醫本身具有成本，包含醫療費用、交通時間、候診時間、寵物外出壓力，以及飼主自身的焦慮。因此，本產品的 V1 目標是提供一個非診斷性的健康決策輔助工具，協助飼主在第一時間理解輕重緩急。
 
-This change introduces a V1 mobile MVP for non-diagnostic pet health decision support.
+## 核心目標
 
-## Goal
+V1 核心一句話：
 
-The V1 goal is to help users understand the urgency of a pet health event.
+拍照了解自己寵物目前的健康狀況，看輕重緩急是否需要就醫。
 
-Core statement:
+## V1 範圍
 
-Take a photo to understand the pet's current health situation and determine the urgency of whether veterinary care is needed.
+V1 聚焦貓咪，優先處理四個高頻健康異常情境：
 
-## Scope
+1. 嘔吐
+2. 姿勢異常／母雞蹲
+3. 排便異常
+4. 排尿異常
 
-V1 focuses on cats and four high-frequency abnormal health events:
+## 核心流程
 
-1. Vomiting
-2. Abnormal posture
-3. Stool abnormality
-4. Urination abnormality
+拍照或上傳圖片 → 症狀補充問答 → 初步健康風險分級 → 紅旗症狀提醒 → 下一步行動建議 → 健康事件紀錄 → 就醫摘要
 
-## Core Flow
+## 非目標
 
-Photo upload or capture -> symptom follow-up questions -> non-diagnostic risk level -> red-flag guidance -> next-step suggestions -> health event record -> vet-ready summary
+V1 不包含：
 
-## Non-Goals
+- AI API 串接
+- 付費功能
+- 藥品地圖
+- 健康社群
+- 獸醫視訊諮詢
+- 保險
+- 正式醫療診斷
+- 開藥或治療方案
 
-V1 does not include:
+## 成功標準
 
-- AI API integration
-- Payment
-- Pharmacy map
-- Community
-- Vet video consultation
-- Insurance
-- Veterinary diagnosis
-- Prescription
-- Treatment plan
+V1 應讓使用者能回答：
 
-## Success Criteria
-
-The V1 app should help users answer:
-
-1. Does my pet's current situation look serious?
-2. What should I do next?
-3. Should I observe, contact a vet, or seek urgent care?
+1. 我的寵物現在看起來嚴不嚴重？
+2. 我現在應該怎麼做？
+3. 我應該先觀察、聯絡獸醫，還是立即就醫？

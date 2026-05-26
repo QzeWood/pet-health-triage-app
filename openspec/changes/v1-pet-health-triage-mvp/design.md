@@ -1,48 +1,46 @@
-﻿# Design: V1 Pet Health Triage MVP
+﻿# Design：V1 寵物健康決策輔助 MVP
 
-## Product Principle
+## 產品原則
 
-This product is not a veterinary diagnosis tool.
+本產品不是獸醫診斷工具，而是健康決策輔助工具。所有 UI、流程與資料結構都必須避免使用「診斷、開藥、治療方案」等醫療診斷用語。
 
-It provides preliminary health risk assessment and decision support. The UI and system copy must avoid diagnosis, prescription, and treatment-plan wording.
+建議使用以下語言：
 
-Allowed wording:
+- 初步健康風險評估
+- 風險分級
+- 紅旗症狀
+- 下一步建議
+- 就醫摘要
+- 健康事件紀錄
 
-- Preliminary health risk assessment
-- Risk level
-- Red-flag symptoms
-- Next-step suggestions
-- Vet-ready summary
-- Health event record
+避免使用以下語言：
 
-Disallowed wording:
+- 診斷
+- 開藥
+- 治療方案
+- 治癒
+- 保證準確
+- AI 獸醫
 
-- Diagnosis
-- Prescription
-- Treatment plan
-- Cure
-- Guaranteed accuracy
-- AI veterinarian
+## 技術架構
 
-## Technical Architecture
+V1 使用 React Native + Expo 建立手機端 App。
 
-The mobile app is built with React Native and Expo.
-
-The app implementation is located in:
+App 位於：
 
 app/
 
-Recommended structure:
+主要模組：
 
-app/src/screens
-app/src/domain
-app/src/mock
-app/src/navigation
-app/src/components
+- screens：畫面
+- domain：共用型別與商業邏輯
+- mock：假資料
+- navigation：流程導覽
+- components：共用 UI 元件
 
-## V1 Screens
+## V1 畫面
 
-V1 includes:
+V1 應包含：
 
 - HomeScreen
 - PetProfileScreen
@@ -53,9 +51,9 @@ V1 includes:
 - EventTimelineScreen
 - VetSummaryScreen
 
-## Domain Types
+## 資料模型
 
-Core domain types:
+核心 domain types：
 
 - Pet
 - HealthEvent
@@ -64,17 +62,17 @@ Core domain types:
 - RiskLevel
 - AssessmentResult
 
-## Risk Levels
+## 風險分級
 
-The app uses four risk levels:
+風險分級包含：
 
-- green: monitor at home
-- yellow: continue observation and consider veterinary care if symptoms persist
-- orange: contact a veterinarian or arrange care soon
-- red: possible emergency, seek urgent veterinary care
+- green：可先觀察
+- yellow：持續觀察，若症狀持續可考慮就醫
+- orange：建議聯絡獸醫或儘快安排就醫
+- red：疑似急症，建議立即就醫
 
-## Safety Boundary
+## 安全邊界
 
-The system must not claim to diagnose disease.
+系統不得宣稱診斷疾病。
 
-If red-flag symptoms are present, the system must recommend contacting a veterinarian or seeking urgent veterinary care.
+若出現紅旗症狀，系統必須建議聯絡獸醫或立即就醫。

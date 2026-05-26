@@ -1,93 +1,93 @@
-﻿# Delta Spec: Pet Health Triage
+﻿# Delta Spec: 寵物健康決策輔助
 
 ## ADDED Requirements
 
-### Requirement: View pet profile
+### Requirement: 查看寵物檔案
 
-The app shall allow the user to view basic pet profile information.
+系統應允許使用者查看寵物基本資料。
 
-#### Scenario: User views pet profile
+#### Scenario: 使用者查看寵物檔案
 
-- Given the user opens the pet profile screen
-- When the system displays pet information
-- Then the system shall show pet name, species, age, sex, weight, and known conditions when available
+- Given 使用者進入寵物檔案頁
+- When 系統顯示寵物資料
+- Then 系統應顯示寵物名稱、物種、年齡、性別、體重與已知疾病等資訊
 
-### Requirement: Select abnormal health event type
+### Requirement: 選擇健康異常事件類型
 
-The app shall allow the user to select an abnormal health event type before starting an assessment flow.
+系統應允許使用者在開始評估前選擇健康異常事件類型。
 
-#### Scenario: User starts a health check
+#### Scenario: 使用者開始健康檢查
 
-- Given the user taps start health check
-- When the system displays event type options
-- Then the user shall be able to select vomiting, abnormal posture, stool abnormality, or urination abnormality
+- Given 使用者點擊開始健康檢查
+- When 系統顯示事件類型選項
+- Then 使用者可以選擇嘔吐、姿勢異常、排便異常或排尿異常
 
-### Requirement: Upload or capture health event image
+### Requirement: 拍照或上傳健康事件圖片
 
-The app shall allow the user to upload or capture an image related to the selected health event.
+系統應允許使用者拍照或上傳與健康事件相關的圖片。
 
-#### Scenario: User uploads an abnormal health image
+#### Scenario: 使用者上傳異常狀況圖片
 
-- Given the user has selected an event type
-- When the user opens the photo upload screen
-- Then the system shall allow the user to take a photo or upload an image from the device
+- Given 使用者已選擇事件類型
+- When 使用者進入圖片上傳頁
+- Then 系統應允許使用者拍照或從裝置上傳圖片
 
-### Requirement: Show symptom questions by event type
+### Requirement: 根據事件類型顯示症狀補充問題
 
-The app shall show structured symptom follow-up questions based on the selected event type.
+系統應根據使用者選擇的事件類型，顯示結構化症狀補充問題。
 
-#### Scenario: User selects vomiting event
+#### Scenario: 使用者選擇嘔吐事件
 
-- Given the user selected a vomiting event
-- When the user opens the symptom questions screen
-- Then the system shall show vomiting-related questions such as frequency, color, appetite, energy, and visible blood
+- Given 使用者選擇嘔吐事件
+- When 使用者進入症狀問答頁
+- Then 系統應顯示與嘔吐相關的問題，例如嘔吐次數、顏色、食慾、精神與是否有血色
 
-#### Scenario: User selects urination abnormality event
+#### Scenario: 使用者選擇排尿異常事件
 
-- Given the user selected a urination abnormality event
-- When the user opens the symptom questions screen
-- Then the system shall show urination-related questions such as frequent litter box visits, little or no urine, blood in urine, and crying or straining
+- Given 使用者選擇排尿異常事件
+- When 使用者進入症狀問答頁
+- Then 系統應顯示與排尿相關的問題，例如是否頻繁進出貓砂盆、是否尿量很少、是否血尿與是否哀叫
 
-### Requirement: Provide non-diagnostic risk level
+### Requirement: 提供非診斷性風險分級
 
-The app shall provide a non-diagnostic health risk level after the user completes the symptom questions.
+系統應在使用者完成症狀問答後，提供非診斷性的健康風險分級。
 
-#### Scenario: User completes symptom questions
+#### Scenario: 使用者完成症狀問答
 
-- Given the user has completed symptom questions
-- When the system generates an assessment result
-- Then the system shall display one of green, yellow, orange, or red risk levels
-- And the system shall not use diagnosis, prescription, or treatment-plan wording
+- Given 使用者已完成症狀問答
+- When 系統產生評估結果
+- Then 系統應顯示 green、yellow、orange 或 red 其中一種風險分級
+- And 系統不得使用診斷、開藥或治療方案等用語
 
-### Requirement: Show red-flag symptoms and next-step suggestions
+### Requirement: 顯示紅旗症狀與下一步建議
 
-The app shall show red-flag symptoms and next-step suggestions on the result screen.
+系統應在結果頁顯示紅旗症狀與下一步建議。
 
-#### Scenario: Result screen displays safety guidance
+#### Scenario: 結果頁顯示安全提醒
 
-- Given the system has generated a risk level
-- When the user views the result screen
-- Then the system shall show red-flag symptoms
-- And the system shall show next-step suggestions
-- And if the risk level is red, the system shall recommend seeking urgent veterinary care
+- Given 系統已產生風險分級
+- When 使用者查看結果頁
+- Then 系統應顯示紅旗症狀
+- And 系統應顯示下一步建議
+- And 若風險等級為 red，系統應建議立即就醫
 
-### Requirement: Save health event
+### Requirement: 儲存健康事件
 
-The app shall allow the user to save the completed health event.
+系統應允許使用者儲存已完成的健康事件。
 
-#### Scenario: User saves health event
+#### Scenario: 使用者儲存本次健康事件
 
-- Given the user has completed an assessment
-- When the user saves the event
-- Then the system shall store the event type, event time, risk level, symptom answers, and summary
+- Given 使用者已完成評估
+- When 使用者儲存事件
+- Then 系統應儲存事件類型、時間、風險分級、症狀回答與摘要
 
-### Requirement: Generate vet-ready summary
+### Requirement: 產生就醫摘要
 
-The app shall generate a copyable summary for veterinary communication.
+系統應產生可複製的就醫摘要，協助飼主與獸醫溝通。
 
-#### Scenario: User generates vet-ready summary
+#### Scenario: 使用者產生就醫摘要
 
-- Given the user has completed a health event assessment
-- When the user opens the vet summary screen
-- Then the system shall display a copyable summary
-- And the summary shall include pet profile, event type, symptom answers, risk level, and owner notes
+- Given 使用者已完成健康事件評估
+- When 使用者進入就醫摘要頁
+- Then 系統應顯示可複製的摘要
+- And 摘要應包含寵物資料、事件類型、症狀回答、風險分級與飼主備註
